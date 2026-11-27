@@ -14,22 +14,26 @@
     }
     
     body{
-        background-color: coral;
-        font-family: 'Courier New', Courier, monospace;
+        background-image: url("chipi.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        font-family: 'Courier New', Courier, monospace
 
     }
     .btn1{
         display:inline-block;
         padding:12px 14px;
-        background-color: goldenrod;
-        color: wheat;
+        background-color: lightskyblue;
+        color: black;
         cursor: pointer;
     }
     .btn2{
         display:inline-block;
         padding: 4px 80px;
-        background-color:cadetblue;
-        color:wheat;
+        background-color:lightskyblue;
+        color:black;
         cursor:pointer;
     }
     .center-text{
@@ -50,23 +54,30 @@
         border-radius: 16px;
         object-fit: cover;
         margin-bottom: 20px;
+        margin-top: 250px;
+    }
+    .gap-circle{
+        margin-top: 275px;
+    }
+    .color{
+        color: chartreuse;
     }
 </style>
 </head>
 <body>
-    <div class="center-box" style="padding: 24px;border:dashed lightgreen; width: fit-content; border-radius: 20px;">
+    <div style="  position: absolute ;padding: 24px;border:dashed lightgreen; width: fit-content; border-radius: 20px;">
 
-    <h1 class="gap-text"> <b> PerpOS </b></h1>
-    <p class=" gap-text"> This is an Os built on the theme of trigonometry, it has many related features and alot of things around this field of mathematics<br><br> heres cool a pic about trigonometry</p>
+    <h1 class="gap-text color"> <b> PerpOS </b></h1>
+    <p class=" gap-text color"> This is an Os built on the theme of trigonometry, it has many related features and alot of things around this field of mathematics<br><br> heres cool a pic about trigonometry</p>
     </div>    
     <br>
-    <img class="center-pic"  src="trigonometric-circle-19578606.webp">
-    <figcaption class="center-text" > Trignometric Circle</figcaption>
-    <p class="gap-text center-text"> A page explaining Trigonometry</p>
+    <img class="gap-circle" src="trigonometric-circle-19578606.webp">
+    <figcaption class="center-text color" > Trignometric Circle</figcaption>
+    <p class="gap-text color"> A page explaining Trigonometry </p>
     <br>
     <p><a href="https://www.britannica.com/science/trigonometry "class="btn1" target="_blank">Click to know about trigonometry</a></p>
-    <p class="gap-text center-text" > So a Central thing in trigonometry is the shape Triangle. <br> Triangles always have <b> Angles</b> between two sides</p>
-    <p class="gap-text center-text"> can calculate the the sides length with those angles.</p>
+    <p class="gap-text color center-text" > So a Central thing in trigonometry is the shape Triangle.(notice how this one's in the center) <br> Triangles always have <b> Angles</b> between two sides</p>
+    <p class="gap-text color center-text">You can calculate the the side's length with those angles.</p>
     <br>
     <p><a href="https://bhanzu.com/math/trigonometry/trigonometric-ratios" class="btn2" target="_blank">Heres a page Explaining all that</a></p>
 </body>
