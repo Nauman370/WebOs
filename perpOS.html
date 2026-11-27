@@ -6,6 +6,13 @@
     <title>Document</title>
 
 <style>
+
+    .gap-text{
+        margin-top: 20px;
+        margin-bottom: 20px;
+
+    }
+    
     body{
         background-color: coral;
         font-family: 'Courier New', Courier, monospace;
@@ -27,19 +34,39 @@
     }
     .center-text{
         text-align: center;
+        margin-top: 20px;
+    }
+    .center-box{
+        border-style: solid;
+        width: 340px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        margin: 0 auto;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .center-pic{
+        display:block;
+        margin:0 auto;
+        border-radius: 16px;
+        object-fit: cover;
+        margin-bottom: 20px;
     }
 </style>
 </head>
 <body>
-    <h1 class="center-text"> <b> PerpOS </b></h1>
-    <p>This is an Os built on the theme of trigonometry, it has many related features and alot of things around this field of mathematics<br><br> heres cool a pic about trigonometry</p>
-    <img style="border-radius: 16px; object-fit: cover;" src="./trigonometric-circle-19578606.webp" alt="trigonometric Circle">
+    <div class="center-box" style="border:solid; width: 200px;">
+
+    <h1 class="gap-text"> <b> PerpOS </b></h1>
+    <p class=" gap-text"> This is an Os built on the theme of trigonometry, it has many related features and alot of things around this field of mathematics<br><br> heres cool a pic about trigonometry</p>
+    </div>    
     <br>
-    <p> A page explaining Trigonometry</p>
+    <img class="center-pic"  src="trigonometric-circle-19578606.webp">
+    <figcaption class="center-text" > Trignometric Circle</figcaption>
+    <p class="gap-text center-text"> A page explaining Trigonometry</p>
     <br>
     <p><a href="https://www.britannica.com/science/trigonometry "class="btn1" target="_blank">Click to know about trigonometry</a></p>
-    <p> So a Central thing in trigonometry is the shape Triangle. <br> Triangles always have <b> Angles</b> between two sides</p>
-    <p> You can calculate the the sides length with those angles.</p>
+    <p class="gap-text center-text" > So a Central thing in trigonometry is the shape Triangle. <br> Triangles always have <b> Angles</b> between two sides</p>
+    <p class="gap-text center-text"> can calculate the the sides length with those angles.</p>
     <br>
     <p><a href="https://bhanzu.com/math/trigonometry/trigonometric-ratios" class="btn2" target="_blank">Heres a page Explaining all that</a></p>
 </body>
