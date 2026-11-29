@@ -12,7 +12,13 @@ setInterval(updatetime, 1000);
 var welcomeScreen = document.querySelector("#welcome");
 var welcomeScreenClose = document.querySelector("#welcomeclose");
 var welcomeScreenOpen = document.querySelector("#welcomeopen");
+var trigscreen=document.querySelector("#trig")
+var trigclose=document.querySelector("#trigclose")
 
+trigclose.addEventListener("click",function(){
+    closewindow(trigscreen);
+});
+DragElement1(trigscreen);
 function closewindow(element) {
     element.style.display = "none";
 }

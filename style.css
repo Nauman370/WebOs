@@ -9,10 +9,10 @@ body{
      margin:0;   
 }
 
-.topborder{
+.topbar{
     display:flex;
     justify-content: space-between;
-    background-color: bisque;
+    background-color: grey;
     font-size: xx-large;
     padding: 0 16px;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -58,8 +58,7 @@ body{
     font-size: 12px;
 }
 
-.infobox{
-    position:absolute;
+.info-box{
     padding: 20px;
     border: solid cornflowerblue ;
     border-radius: 20px ;
@@ -72,9 +71,9 @@ body{
     border: 5px solid violet;
     border-radius: 21px;
 }
-.gaptext{margin:20px 0;}
+.gap-text{margin:20px 0;}
 .color{color:rgb(103, 186, 189)}
-.centertext{text-align: center; margin-top: 20px;}
+.center-text{text-align: center; margin-top: 20px;}
 
 .btn1{
     display: inline-block;

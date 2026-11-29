@@ -7,32 +7,45 @@
     <link rel="stylesheet" type="text/css" href="style.css"/>
 </head>
 <body>
-
-    <div id="App" style="padding-top: 72px; padding-left: 12px;">
-        <div style="text-align: center; padding: 24px; color: brown; filter: drop-shadow(0 0 12px grey); width: fit-content">
-            <img src="./app.jpeg" style="width: 128px;height: auto ; border-radius: 50px;">
-            <p style="margin: 0px;color: chocolate;">Trigonometric ratios</p>
-    <div class="selected">
-
+    <div class="topbar">
+        <p id="welcomeopen" style="cursor: pointer; color: seashell ;font-size: x-large; justify-content: center;" >Perp OS</p>
+        <p id="LiveTime" style="color: seashell;">Time</p>
+    </div>
+        <div class="info-box" style="margin-top: 90px; margin-left:20px ;">
+        <p class="gap-text color"style="justify-content:center; margin:0">This is an OS built on the theme of trigonometry</p>
+    </div>   
+    <div id="App" style= "padding-left: 12px;">
+        <div onclick="handleIconTap(this,document.querySelector('#trig'))" style="text-align: center; padding: 24px; color: brown; filter: drop-shadow(0 0 12px grey); width: fit-content">
+            <img src="./app.jpeg" style="width: 128px;height: auto ; border-radius: 98px;">
+            <p style="margin: 0px;color: rgb(197, 93, 19);">Trigonometric ratios</p>
     </div> 
         </div>
-    <div class="topbar">
-        <p id="welcomeopen" style="cursor: pointer; color: brown ;font-size: x-large; justify-content: center;" >Perp OS</p>
-        <p id="LiveTime" style="color: aqua;">Time</p>
-    </div>
-    <div class="window" id="welcome" style="top: calc(50% - 90px); left: calc(50% - 180px);">
+    <div class="window" id="welcome" style="top: calc(50% - 150px); left: calc(50% - 100px);">
         <div class="windowheader" id="welcomeheader">
             <div class="closebutton" id="welcomeclose">X</div>
             <p class="headertext" style="margin-top: auto;">Welcome to PerpOS</p>
             <div style="width: 20px;"></div>
         </div>
-        <div style="padding: 16px; color: white;">
-            <p></p>
-        </div>
     </div>
-    <div class="info-box">
-        <p class="gap-text color">This is an OS built on the theme of trigonometry</p>
-    </div>    
+    <div class="window" id="trig" style=" display:none; top: calc(50% - 150px); left: calc(50% - 100px); width: 511px;">
+        <div class="windowheader" id="trigheader">
+            <div class="closebutton" id="trigclose">X</div>
+            <p class="headertext" style="margin-top: auto;">Trigonometric ratios</p>
+            <div style="width: 20px;"></div>
+        </div>
+        <div style="padding: 16px; color: whitesmoke;">
+            <h1 style="font-size: xx-large; font-weight: 300; font-family: fantasy; justify-content: center;">Trigonometry</h1>
+            <br>
+            <h2 style="font-size: x-large; font-weight: 200; font-family: fantasy; justify-content: left;">Introduction</h2> 
+            <br>
+            <p>Trigonometric ratios connect an acute angle in a right-angled triangle to the ratios of its side lengths, letting you find missing sides or angles. The three main ratios—sine, cosine, and tangent—are easiest to remember with</p>
+            <h3 style="font-size: x-large; font-weight: 200; font-family: fantasy; justify-content: left;">Ratios</h3>
+            <p><b>SOH CAH TOA</b></p>
+            <p><b>Sin(&theta;)</b> = Opposite / Hypotenuse</p>
+            <p><b>Cos(&theta;)</b> = Adjacent / Hypotenuse</p>
+            <p><b>Tan(&theta;)</b> = Opposite / Adjacent</p>
+        </div>
+    </div> 
     
     <p class="color" style="margin-top: 200px;">A page explaining Trigonometry</p>
     <p><a href="https://www.britannica.com/science/trigonometry" class="btn1" target="_blank">Click to know about trigonometry</a></p>
