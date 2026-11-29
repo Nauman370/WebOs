@@ -6,7 +6,7 @@ function updatetime() {
 updatetime();
 setInterval(updatetime, 1000);
 
-DragElement1(document.getElementById("Welcome"));
+DragElement1(document.getElementById("welcome"));
 
 function DragElement1(element) {
     var initialX = 0;
