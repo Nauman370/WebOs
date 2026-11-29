@@ -16,7 +16,46 @@ var trigscreen=document.querySelector("#trig")
 var trigclose=document.querySelector("#trigclose")
 var biggestIndex=10;
 var topbar=document.querySelector("#top")
+var trigLessons = [
+  {
+    title: "1. Ratios",
+    content: `
+      <h2 style="margin-top: 0; font-family: fantasy;">Primary Ratios (SOH-CAH-TOA)</h2>
+      <p>Trigonometric ratios connect an acute angle (&theta;) in a right triangle to its side lengths:</p>
+      <p><b>Sin(&theta;)</b> = Opposite / Hypotenuse</p>
+      <p><b>Cos(&theta;)</b> = Adjacent / Hypotenuse</p>
+      <p><b>Tan(&theta;)</b> = Opposite / Adjacent</p>
+    `
+  },
+  {
+    title: "2. Reciprocals",
+    content: `
+      <h2 style="margin-top: 0; font-family: fantasy;">Reciprocal Ratios</h2>
+      <p>Flip the three primary ratios upside down:</p>
+      <p><b>Csc(&theta;)</b> = Hypotenuse / Opposite (1 / Sin)</p>
+      <p><b>Sec(&theta;)</b> = Hypotenuse / Adjacent (1 / Cos)</p>
+      <p><b>Cot(&theta;)</b> = Adjacent / Opposite (1 / Tan)</p>
+    `
+  },
+  {
+    title: "3. Standard Angles",
+    content: `
+      <h2 style="margin-top: 0; font-family: fantasy;">Standard Angles</h2>
+      <p><b>0&deg;:</b> Sin = 0 | Cos = 1 | Tan = 0</p>
+      <p><b>30&deg;:</b> Sin = 1/2 | Cos = &radic;3/2 | Tan = 1/&radic;3</p>
+      <p><b>45&deg;:</b> Sin = &radic;2/2 | Cos = &radic;2/2 | Tan = 1</p>
+      <p><b>60&deg;:</b> Sin = &radic;3/2 | Cos = 1/2 | Tan = &radic;3</p>
+      <p><b>90&deg;:</b> Sin = 1 | Cos = 0 | Tan = Undefined</p>
+    `
+  }
+];
 
+function loadTrigLesson(index){
+    var contentBox=document.querySelector("#trigContent");
+    if(contentBox){
+        contentBox.innerHTML=trigLessons[index].content;
+    }
+}
 function openwindow(element){
     element.style.display="flex";
     biggestIndex++;
@@ -28,7 +67,7 @@ function handlewindowtap(element){
     element.style.zIndex=biggestIndex
     topbar.style.zIndex=biggestIndex+1;
     if(selectedIcon){
-        deselectIcon(selectIcon)
+        deselectIcon(selectIcon);
     }
 }
 
@@ -46,11 +85,6 @@ DragElement1(trigscreen);
 function closewindow(element) {
     element.style.display = "none";
 }
-
-function openwindow(element) {
-    element.style.display = "flex";
-}
-
 welcomeScreenClose.addEventListener("click", function() {
     closewindow(welcomeScreen);
 });
