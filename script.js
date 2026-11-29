@@ -94,7 +94,7 @@ function handleIconTap(element, targetWindow) {
     if (element.classList.contains("selected")) {
         deselectIcon(element);
         if (targetWindow) {
-            openwindow(targetWindow); // Pass the specific window element to open
+            openwindow(targetWindow);
         }
     } else {
         selectIcon(element);
