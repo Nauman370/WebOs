@@ -3,104 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
-<style>
-
-    .gap-text{
-        margin-top: 20px;
-        margin-bottom: 20px;
-
-    }
-    .gap{
-        margin-top: auto;
-        margin-bottom: auto;
-    }
-    body{
-        background-image: url("wallpaper.jpeg");
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        font-family: 'Courier New', Courier, monospace;
-        background-color: rgba(0, 252, 189, 0.815) ;
-
-    }
-    .btn1{
-        display:inline-block;
-        padding:12px 14px;
-        background-color: lightskyblue;
-        color: black;
-        cursor: pointer;
-    }
-    .btn2{
-        display:inline-block;
-        padding: 4px 80px;
-        background-color:lightskyblue;
-        color:black;
-        cursor:pointer;
-    }
-    .center-text{
-        text-align: center;
-        margin-top: 20px;
-    }
-    .center-box{
-        border-style: solid;
-        width: 340px;
-        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-        margin: 0 auto;
-        text-align: center;
-        margin-bottom: 20px;
-    }
-    .center-pic{
-        display:block;
-        margin:0 auto;
-        border-radius: 16px;
-        object-fit: cover;
-        margin-bottom: 20px;
-        margin-top: 250px;
-    }
-    .gap-circle{
-        margin-top: 275px;
-    }
-    .color{
-        color: rgb(0, 204, 255);
-    }
-</style>
+    <title>Perp OS</title>
+    <link rel="stylesheet" type="text/css" href="style.css"/>
 </head>
 <body>
-    <div
-     id="welcome" style="border: solid;display: flex;flex-direction: column;border-radius: 16px;position: absolute;top: calc(50% - 90px);left: calc(50% - 180px);background-color:cadetblue;">
-     <div id="welcomeheader" style="display: flex;cursor: move;align-items: center;width: 100%;justify-content: center; margin-top: 8px;">
-        <p style="margin: 0px;color: darkblue;font-weight: 500">Welcome to PerpOS
-        </p>
-
-     </div>
-
-
-
-    
-
+    <div class="topbar">
+        <p id="welcomeopen" style="cursor: pointer;">Perp OS</p>
+        <p id="LiveTime">Time</p>
     </div>
-
-    <div style="display: flex; justify-content: center; justify-content: space-between; background-color: rgba(200, 223, 212, 0.274); ;font-size: x-large;">
-    <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"> Perp OS</p>
-    <p id="LiveTime"style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Time</p>
+    <div class="window" id="welcome" style="top: calc(50% - 90px); left: calc(50% - 180px);">
+        <div class="windowheader" id="welcomeheader">
+            <div class="closebutton" id="welcomeclose">X</div>
+            <p class="headertext">Welcome to PerpOS</p>
+            <div style="width: 20px;"></div>
+        </div>
+        <div style="padding: 16px; color: white;">
+            <p>Welcome! Click and drag the header to move me, or click X to close.</p>
+        </div>
     </div>
-
-
-    <div
-    <div style="  position: absolute ;padding: 20px;border:solid rgb(144, 238, 222); width: fit-content; border-radius: 20px;">
-    <p class=" gap-text color"> This is an Os built on the theme of trigonometry, it has many related features and alot of things around this field of mathematics</p>
+    <div class="info-box">
+        <p class="gap-text color">This is an OS built on the theme of trigonometry, it has many related features and a lot of things around this field of mathematics.</p>
     </div>    
-    <br>
-    <p class="color" style="margin-top: 200px;"> A page explaining Trigonometry </p>
-    <br>
-    <p><a href="https://www.britannica.com/science/trigonometry "class="btn1" target="_blank" style="margin-top: 100px;">Click to know about trigonometry</a></p>
-    <p class="gap color center-text" > So a Central thing in trigonometry is the shape Triangle.(notice how this one's in the center) <br> Triangles always have <b> Angles</b> between two sides</p>
-    <p class="gap color center-text">You can calculate the the side's length with those angles.</p>
-    <br>
-    <p><a href="https://bhanzu.com/math/trigonometry/trigonometric-ratios" class="btn2" target="_blank">Heres a page Explaining all that</a></p>
-    <script src="script.js"> </script>
+    
+    <p class="color" style="margin-top: 200px;">A page explaining Trigonometry</p>
+    <p><a href="https://www.britannica.com/science/trigonometry" class="btn1" target="_blank">Click to know about trigonometry</a></p>
+    
+    <p class="gap color center-text">So a central thing in trigonometry is the shape Triangle. <br> Triangles always have <b>Angles</b> between two sides.</p>
+    <p class="gap color center-text">You can calculate the side's length with those angles.</p>
+    <p><a href="https://bhanzu.com/math/trigonometry/trigonometric-ratios" class="btn2" target="_blank">Here's a page explaining all that</a></p>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -8,6 +8,25 @@ setInterval(updatetime, 1000);
 
 DragElement1(document.getElementById("welcome"));
 
+var welcomeScreen=document.querySelector("#welcome")
+function closewindow(element){
+    element.style.display="none"
+
+}
+function openwindow(element){
+    element.style.display="flex"
+}
+
+var welcomeScreenClose=document.querySelector("#welcomeclose")
+var welcomeScreenOpen=document.querySelector("#welcomeopen")
+
+welcomeScreenClose.addEventListener ("click",function() {
+
+    closewindow(welcomeScreen)
+})
+welcomeScreenOpen.addEventListener("click",function(){
+    openwindow(welcomeScreen)
+})
 function DragElement1(element) {
     var initialX = 0;
     var initialY = 0;
