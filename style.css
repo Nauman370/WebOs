@@ -1,0 +1,58 @@
+body{
+    background-image: url("wallpaper.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Courier New', Courier, monospace;
+     background-color: aliceblue;
+     margin:0;   
+}
+
+.topborder{
+    display:flex;
+    justify-content: space-between;
+    background-color: bisque;
+    font-size: xx-large;
+    padding: 0 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.window{
+    border:solid;
+    border: radius 25px; ;
+    display: flex;
+    position: absolute;
+    width: 600px;
+    z-index: 10;
+    background-color: blue ;
+    flex-direction: column;
+}
+.windowheader{
+    display: flex;
+    cursor:move;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 16px;
+
+}
+.headertext{
+    margin: 0px;
+    color: burlywood;
+    font-weight: 500;
+}
+
+.closebutton{
+    border: solid ;
+    border-radius: 20px;
+    width: 55px;;
+    height:35px;
+    color: seagreen;
+    cursor:pointer;
+    margin-left: 6px;
+}
+
+.infobox{
+    
+}
