@@ -1,33 +1,35 @@
+
 function updatetime() {
     var time = new Date().toLocaleString();
     var timetext = document.querySelector("#LiveTime");
-    timetext.innerHTML = time;
+    if (timetext) {
+        timetext.innerHTML = time;
+    }
 }
 updatetime();
 setInterval(updatetime, 1000);
 
-DragElement1(document.getElementById("welcome"));
+var welcomeScreen = document.querySelector("#welcome");
+var welcomeScreenClose = document.querySelector("#welcomeclose");
+var welcomeScreenOpen = document.querySelector("#welcomeopen");
 
-var welcomeScreen=document.querySelector("#welcome")
-function closewindow(element){
-    element.style.display="none"
-
+function closewindow(element) {
+    element.style.display = "none";
 }
-function openwindow(element){
-    element.style.display="flex"
+
+function openwindow(element) {
+    element.style.display = "flex";
 }
-var selectedIcon=undefined
 
-var welcomeScreenClose=document.querySelector("#welcomeclose")
-var welcomeScreenOpen=document.querySelector("#welcomeopen")
+welcomeScreenClose.addEventListener("click", function() {
+    closewindow(welcomeScreen);
+});
 
-welcomeScreenClose.addEventListener ("click",function() {
+welcomeScreenOpen.addEventListener("click", function() {
+    openwindow(welcomeScreen);
+});
 
-    closewindow(welcomeScreen)
-})
-welcomeScreenOpen.addEventListener("click",function(){
-    openwindow(welcomeScreen)
-})
+DragElement1(welcomeScreen);
 
 function DragElement1(element) {
     var initialX = 0;
@@ -35,8 +37,9 @@ function DragElement1(element) {
     var newX = 0;
     var newY = 0;
 
-    if (document.getElementById(element.id + "header")) {
-        document.getElementById(element.id + "header").onmousedown = startdragging;
+    var header = document.getElementById(element.id + "header");
+    if (header) {
+        header.onmousedown = startdragging;
     } else {
         element.onmousedown = startdragging;
     }
@@ -49,7 +52,7 @@ function DragElement1(element) {
         initialY = e.clientY;
 
         document.onmouseup = stopDragging;
-        document.onmousemove = DragElement; 
+        document.onmousemove = DragElement;
     }
 
     function DragElement(e) {
@@ -67,7 +70,33 @@ function DragElement1(element) {
     }
 
     function stopDragging() {
-        document.onmouseup = null; 
+        document.onmouseup = null;
         document.onmousemove = null;
+    }
+}
+
+var selectedIcon = undefined;
+
+function selectIcon(element) {
+    if (selectedIcon && selectedIcon !== element) {
+        deselectIcon(selectedIcon);
+    }
+    element.classList.add("selected");
+    selectedIcon = element;
+}
+
+function deselectIcon(element) {
+    element.classList.remove("selected");
+    selectedIcon = undefined;
+}
+
+function handleIconTap(element, targetWindow) {
+    if (element.classList.contains("selected")) {
+        deselectIcon(element);
+        if (targetWindow) {
+            openwindow(targetWindow); // Pass the specific window element to open
+        }
+    } else {
+        selectIcon(element);
     }
 }
