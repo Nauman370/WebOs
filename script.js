@@ -14,7 +14,31 @@ var welcomeScreenClose = document.querySelector("#welcomeclose");
 var welcomeScreenOpen = document.querySelector("#welcomeopen");
 var trigscreen=document.querySelector("#trig")
 var trigclose=document.querySelector("#trigclose")
+var biggestIndex=10;
+var topbar=document.querySelector("#top")
 
+function openwindow(element){
+    element.style.display="flex";
+    biggestIndex++;
+    element.style.zIndex=biggestIndex;
+    topbar.style.zIndex=biggestIndex+1;
+}
+function handlewindowtap(element){
+    biggestIndex++
+    element.style.zIndex=biggestIndex
+    topbar.style.zIndex=biggestIndex+1;
+    if(selectedIcon){
+        deselectIcon(selectIcon)
+    }
+}
+
+function addwindowtaphandling(element){
+    element.addEventListener("mousedown",function(){
+        handlewindowtap(element)
+});
+}
+addwindowtaphandling(welcomeScreen)
+addwindowtaphandling(trigscreen)
 trigclose.addEventListener("click",function(){
     closewindow(trigscreen);
 });
