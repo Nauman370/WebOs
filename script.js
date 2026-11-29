@@ -16,6 +16,7 @@ function closewindow(element){
 function openwindow(element){
     element.style.display="flex"
 }
+var selectedIcon=undefined
 
 var welcomeScreenClose=document.querySelector("#welcomeclose")
 var welcomeScreenOpen=document.querySelector("#welcomeopen")
@@ -27,6 +28,7 @@ welcomeScreenClose.addEventListener ("click",function() {
 welcomeScreenOpen.addEventListener("click",function(){
     openwindow(welcomeScreen)
 })
+
 function DragElement1(element) {
     var initialX = 0;
     var initialY = 0;
